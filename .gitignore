@@ -1,0 +1,10 @@
+﻿node_modules/
+.env
+.env.*
+!.env.example
+service-account.json
+*service-account*.json
+supabase/.temp/
+backend/supabase/.temp/
+cybersathi-audit.txt
+.DS_Store
